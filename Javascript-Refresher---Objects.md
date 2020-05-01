@@ -175,8 +175,6 @@ const charlotte={
 mother:{age:20}
 child:charlotte.mother
 }
-{"Attachments":[{"__type":"ItemIdAttachment:#Exchange","ItemId":{"__type":"ItemId:#Exchange","ChangeKey":null,"Id":"AAMkAGYwNWRlODU4LWM4ZWQtNGRmYi1iMzE2LTAxNWVlNWVmYzI2YQBGAAAAAADtFDhpp7tfSLjlZCZlE32MBwA5Mu7PAloZTbcIVVCaDtj7AAAAAAEMAAA5Mu7PAloZTbcIVVCaDtj7AAC0D//4AAA="},"Name":"Biobank Storage Fee RFA","IsInline":false}]}
-
 
 console.log(charlotte.mother.age) //20
 console.log(charlotte.child.age) //20
