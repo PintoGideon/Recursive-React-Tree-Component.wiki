@@ -97,6 +97,77 @@ __proto__:Object.prototype
 ```
 
 
+### Prototypal nature of JavaScript
+
+The `new` keyword automates the hard work of creating a new user object manually and returning it.
+
+```javascript
+function userCreator(name,score){
+this.name=name;
+this.score=score;
+}
+
+userCreator.prototype.increment=function(){
+this.score++
+}
+
+```
+
+### Interlude - Functions are both objects and functions
+
+
+```javascript
+function multiplyBy2(num){
+return num*2
+}
+
+multiplyBy2.stored=4
+multuplyBy2.stored=4
+multiplyBy2.prototype={}
+```
+```javascript
+
+function userCreator(name,score){
+this.name=name;
+this.score=score
+}
+
+userCreator.prototype.increment=function(){this.score++;)
+userCreator.prototype.login=function(){console.log("Login"):
+
+const user1=new userCreator("Eva",9);
+
+```
+
+Now I cannot look at the `userCreator` function and assume that it requires the `new` keyword to run.
+
+### Class keyword
+
+The `class` keyword is just syntactic sugar.
+
+```javascript
+class UserCreator(){
+
+constructor(name,score){
+this.name=name;
+this.score=score
+}
+
+increment(){
+this.score++
+}
+login(){
+console.log('Login')
+}
+
+}
+
+```
+
+
+
+
+
 
 
 
