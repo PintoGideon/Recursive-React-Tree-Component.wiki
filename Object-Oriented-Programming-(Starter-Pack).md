@@ -23,6 +23,15 @@ address:sherlock.address
 
 When we use `address:sherlock.address`, we must figure out the value of sherlock.address and point the address property wire at that value. It's the value that matters and not how we found it.
 
+![step2_](https://user-images.githubusercontent.com/15992276/81020053-f864fc00-8e35-11ea-91d1-e09020895e9c.gif)
+
+![step3](https://user-images.githubusercontent.com/15992276/81020054-f8fd9280-8e35-11ea-95a8-d57f4114066a.png)
+
+![step4](https://user-images.githubusercontent.com/15992276/81020055-f8fd9280-8e35-11ea-9ca2-a301eb533605.png)
+
+<img width="594" alt="step 5" src="https://user-images.githubusercontent.com/15992276/81020056-f9962900-8e35-11ea-8964-8ca451c5c0cb.png">
+
+
 Changing the properties now.
 
 ```javascript
