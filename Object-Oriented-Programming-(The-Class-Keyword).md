@@ -59,3 +59,61 @@ super(paidName,score);
 
 The keyword `extends` sets the `paidUserCreator.prototype's` __proto__ to `usercreator.prototype`
 
+
+
+##3 Advanced concepts
+
+```javascript
+class Person{
+constructor(name){
+this.name=name;
+}
+describe(){
+return `Person named ${this.name}`
+}
+}
+
+const jane= new Person("Jane");
+const tarzan=new Person("Tarzan");
+
+```
+
+Class Person has two methods:
+
+1. The normal method .describe()
+2. The special method .constructor() which is called directly after a new instance has been created and initalizes the instance.
+
+### Under the hood
+
+The class `Person` has the property `.prototype` that points to an object that is the prototype of all instances of `Person`.
+It is interesting to note that both constructs inside class Person (.constructor and describe()) created properties for `Person.prototype`, not in `Person`.
+
+Also, `Person.prototype.constructor` points back to `Person`. 
+
+```javascript
+const jane= new Person('Jane');
+const cheeta= new jane.constructor('Cheeta');
+```
+
+### Static properties
+
+```javascript
+class Bar{
+static staticMethod(){
+return 'staticMethod`;
+}
+static get staticGetter(){
+return 'staticGetter';
+}
+}
+```
+All constructs in the body of the following class declaration create so-called `static` properties- properties of `Bar` itself.
+
+
+
+
+
+
+
+
+
