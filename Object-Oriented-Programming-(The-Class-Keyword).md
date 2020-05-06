@@ -61,7 +61,7 @@ The keyword `extends` sets the `paidUserCreator.prototype's` __proto__ to `userc
 
 
 
-##3 Advanced concepts
+### Advanced concepts
 
 ```javascript
 class Person{
