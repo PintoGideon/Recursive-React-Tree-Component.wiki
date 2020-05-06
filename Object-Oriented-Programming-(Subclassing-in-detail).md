@@ -30,7 +30,7 @@ jane.describe(),
 'Person named Jane (CTO)');
 ```
 
-1. Inside a `.construction() method`, you must call the super-constructor via super() before you can access `this`. That's because `this` doesn't exists before the super-constructor is called.
+1. Inside a `.construction() method`, you must call the super-constructor via super() before you can access `this`. That's because `this` doesn't exist before the super-constructor is called.
 
 2. Static methods are also inherited. For example, `Employee` inherits the static method `.logNames()`.
 
