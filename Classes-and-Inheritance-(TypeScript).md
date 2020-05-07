@@ -113,6 +113,9 @@ const pizzas=list.getList();
 ### Function Overloads
 
 ```typescript
+function reverse(str:string):string;
+function reverse<T>(arr:T[]):T[]
+
 function reverse(something:string | any[]):string | any[]{
 if(typeof something==='string'){
 return something.split('').reverse().join('');
@@ -122,6 +125,9 @@ return something.slice().reverse();
 
 reverse('Pepperoni')
 reverse(['bacon','pepperoni','chili','mushrooms'])
+
+
+
 ```
 
 
