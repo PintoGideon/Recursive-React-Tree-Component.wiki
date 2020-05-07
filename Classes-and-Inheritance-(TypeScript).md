@@ -62,5 +62,66 @@ const pizza=new Pizza('Pepperoni',['small','medium']);
 console.log(pizza.availableSizes)
 ```
 
+### Generics
+
+```typescript
+
+class Pizza {
+constructor(private name:string, private price:number){
+}
+}
+
+
+class List {
+private list: any[];
+
+addItem(item:any):void{
+this.list.push(item);
+}
+
+getList():any[]{
+return this.list
+}
+}
+
+const list= new List();
+list.addItem(new Pizza('Pepperoni',14)); // Array of type Pizza
+
+const pizzas=list.getList();
+```
+We can add a placeholder type instead of `any`.
+
+
+```typescript
+class List <T>{
+private list:T[]
+
+addItem(item:T):void{
+this.list.push(item);
+}
+
+getList():T[]{
+return this.list;
+}
+}
+
+const list=new List<Pizza>();
+list.addItem(new Pizza('Pepperoni',15));
+const pizzas=list.getList();
+```
+
+### Function Overloads
+
+```typescript
+function reverse(something:string | any[]):string | any[]{
+if(typeof something==='string'){
+return something.split('').reverse().join('');
+}
+return something.slice().reverse();
+}
+
+reverse('Pepperoni')
+reverse(['bacon','pepperoni','chili','mushrooms'])
+```
 
 
