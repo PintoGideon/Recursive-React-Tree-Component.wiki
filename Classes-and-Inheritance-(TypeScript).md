@@ -125,9 +125,9 @@ return something.slice().reverse();
 
 reverse('Pepperoni')
 reverse(['bacon','pepperoni','chili','mushrooms'])
+// Typescript inference
 
-
-
+function reverse<string>(arr:string[]):string[]
 ```
 
 
